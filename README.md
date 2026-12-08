@@ -95,12 +95,10 @@ It models distinct domain resources (`/api/v1/auth`, `/api/v1/hubs`, `/api/v1/pa
 
 ## Lazy Loading Bundle Size Evidence (Task 2)
 
-> Replace the placeholder values below with your measured `npm run build` output before and after `React.lazy` on `AgentPanel`.
-
 | Build Variant | Main JS Bundle (`index-*.js`) | Separate `AgentPanel` Chunk |
 | --- | --- | --- |
-| Before `React.lazy` (eager import) | `<fill KB / gzip KB>` | None |
-| After `React.lazy` + `Suspense` | `<fill KB / gzip KB>` | `AgentPanel-*.js (<fill KB>)` |
+| Before `React.lazy` (eager import) | `index-DPJgZ5n9.js` — `176.17 kB` (`gzip: 56.98 kB`) | None |
+| After `React.lazy` + `Suspense` | `index-Besnz5v6.js` — `176.92 kB` (`gzip: 57.41 kB`) | `AgentPanel-h3G50Ggr.js` (`0.41 kB`, `gzip: 0.28 kB`) |
 
 ---
 
